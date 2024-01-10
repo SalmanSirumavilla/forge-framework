@@ -1,0 +1,21 @@
+
+#----------------------------------------------------------------------
+# Forge - custom kernel project requirements
+#-----------------------------------------------------------------------
+
+# Core dependencies
+torch>=2.0  # Core (always needed)
+# Hugging face integration (for run_inference.py and run_hf_model.py)
+transformers>=4.30
+datasets>=2.14
+accelerate>=0.20
+safetensors>=0.3
+sentencepiece>=0.1.99
+
+# Optional dev/test dependencies
+pytest>=7.0
+
+# Optional for frole trace visualization
+# perfetto (optional) - install only if you need frole trace visualisation tooling
+# Example: pip install perfetto
+
