@@ -16,5 +16,6 @@ build/
 /tmp/
 /sys
 /1
-*.pyc.DS_Store
+*.pyc
+.DS_Store
 errors.txt
